@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-06 17:57",
+ "cap_nhat": "2026-12-07 19:12",
  "trang_thai": "ok",
  "nguon": "Sentinel-1 (ESA Copernicus), giao thoa ASF HyP3 INSAR_ISCE_MULTI_BURST 80 m, chuỗi thời gian SBAS",
  "quy_uoc": "Tốc độ theo hướng nhìn vệ tinh (LOS, mm/năm): dương = về phía vệ tinh, âm = ra xa",
@@ -23,11 +23,11 @@
   {
    "ma": "T128A-KV1",
    "vet": "128A",
-   "so_giao_thoa": 138,
-   "so_ngay_chup": 34,
+   "so_giao_thoa": 143,
+   "so_ngay_chup": 35,
    "tu": "2025-10-04",
-   "den": "2026-11-23",
-   "diem_anh_tin_cay": 934,
+   "den": "2026-12-05",
+   "diem_anh_tin_cay": 968,
    "diem_anh_hanh_lang": 10587,
    "trang_thai": "ok"
   }
@@ -86,32 +86,32 @@
   "KV1-Km116": {
    "n": 43,
    "v_tv": 3.8,
-   "v_max": 12.5,
-   "p90": 7.6,
+   "v_max": 13.0,
+   "p90": 7.8,
    "ty_le_20": 0.0,
-   "v90_max": 31.2,
+   "v90_max": 42.6,
    "v_doc": -5.6,
    "muc": 0
   },
   "KV1-Km119": {
    "n": 16,
-   "v_tv": -5.8,
-   "v_max": -18.0,
-   "p90": 14.2,
+   "v_tv": -5.5,
+   "v_max": -17.8,
+   "p90": 14.1,
    "ty_le_20": 0.0,
-   "v90_max": -10.8,
-   "v_doc": 10.9,
+   "v90_max": -12.2,
+   "v_doc": 10.8,
    "muc": 1
   },
   "KV1-Km122": {
-   "n": 20,
-   "v_tv": -0.5,
-   "v_max": -16.1,
-   "p90": 8.3,
+   "n": 28,
+   "v_tv": -0.8,
+   "v_max": -15.6,
+   "p90": 11.2,
    "ty_le_20": 0.0,
-   "v90_max": -19.6,
-   "v_doc": -1.0,
-   "muc": 0
+   "v90_max": -3.4,
+   "v_doc": -1.3,
+   "muc": 1
   }
  },
  "diem_nong": [
