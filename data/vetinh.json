@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 08:59",
+ "updated": "2026-12-20 23:13",
  "trang_thai": "ok",
  "loi": [],
  "mua": {
@@ -607,7 +607,7 @@
    "duong": "GRIP4 (1 đoạn)",
    "kiem_tra_gps_m": {},
    "S1": {
-    "ngay": "2026-12-10 18:13",
+    "ngay": "2026-12-20 05:58",
     "chieu": "đi lên + đi xuống",
     "ve_tinh": "Sentinel-1D",
     "cac_luot": [
@@ -627,19 +627,42 @@
       "chieu": "đi xuống",
       "quy_dao": 164,
       "ve_tinh": "Sentinel-1D",
-      "ngay": "2026-12-08 05:58",
-      "so_anh_nen": 6,
-      "tong_ha": 0.0,
+      "ngay": "2026-12-20 05:58",
+      "so_anh_nen": 7,
+      "tong_ha": 1.4,
       "lech_chung_dB": {
-       "VH": 0.19,
-       "VV": -0.06
+       "VH": 0.06,
+       "VV": -0.19
       }
      }
     ],
-    "so_anh_nen": 6,
+    "so_anh_nen": 7,
     "hanh_lang_ha": 1169.0,
-    "tong_ha": 0.0,
-    "vung": [],
+    "tong_ha": 1.4,
+    "vung": [
+     {
+      "xy": [
+       103.55951,
+       21.55207
+      ],
+      "ha": 0.84,
+      "cach_duong_m": 230,
+      "dVH_dB": 3.8,
+      "chieu": "đi xuống",
+      "km": 345.0
+     },
+     {
+      "xy": [
+       103.59802,
+       21.52835
+      ],
+      "ha": 0.56,
+      "cach_duong_m": 186,
+      "dVH_dB": -4.8,
+      "chieu": "đi xuống",
+      "km": 339.06
+     }
+    ],
     "dien_rong": false
    },
    "S2": {
