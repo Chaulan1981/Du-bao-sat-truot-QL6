@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 10:07",
+ "updated": "2026-12-26 23:53",
  "trang_thai": "ok",
  "loi": [],
  "mua": {
@@ -677,11 +677,11 @@
    },
    "S2": {
     "tu_ngay": "2026-12-06",
-    "anh_moi_nhat": "2026-12-21",
+    "anh_moi_nhat": "2026-12-26",
     "so_anh": 5,
-    "quang_may_%": 24,
+    "quang_may_%": 2,
     "tong_ha": 0.0,
-    "lech_chung_NDVI": -0.338,
+    "lech_chung_NDVI": -0.194,
     "vung": []
    }
   },
@@ -717,11 +717,11 @@
    },
    "S2": {
     "tu_ngay": "2026-12-06",
-    "anh_moi_nhat": "2026-12-21",
-    "so_anh": 6,
-    "quang_may_%": 97,
+    "anh_moi_nhat": "2026-12-26",
+    "so_anh": 5,
+    "quang_may_%": 96,
     "tong_ha": 2.14,
-    "lech_chung_NDVI": -0.065,
+    "lech_chung_NDVI": -0.064,
     "vung": [
      {
       "xy": [
